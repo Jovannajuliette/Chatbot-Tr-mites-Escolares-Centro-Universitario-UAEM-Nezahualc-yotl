@@ -1,0 +1,1008 @@
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin: 0;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background:
+        #f3f5f1;
+
+    color:
+        #20251f;
+
+}
+
+
+/* ==========================================
+   APLICACIÓN
+========================================== */
+
+.aplicacion {
+
+    height: 100vh;
+
+    display: flex;
+
+}
+
+
+/* ==========================================
+   BARRA LATERAL
+========================================== */
+
+.barra-lateral {
+
+    width: 270px;
+
+    background:
+        #123d2b;
+
+    color: white;
+
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 20px 14px;
+
+    border-right:
+        1px solid #c6a84b;
+
+}
+
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding:
+        8px 8px 22px;
+
+}
+
+
+.logo-icono {
+
+    width: 44px;
+
+    height: 44px;
+
+    border-radius: 13px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        #c6a84b;
+
+    font-size: 23px;
+
+}
+
+
+.logo-texto {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+.logo-texto strong {
+
+    font-size: 17px;
+
+}
+
+
+.logo-texto span {
+
+    font-size: 12px;
+
+    color:
+        #d8d8d8;
+
+}
+
+
+/* ==========================================
+   NUEVA CONVERSACIÓN
+========================================== */
+
+.nueva-conversacion {
+
+    border:
+        1px solid #c6a84b;
+
+    background:
+        #174a35;
+
+    color: white;
+
+    border-radius: 12px;
+
+    padding: 13px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    margin-bottom: 28px;
+
+}
+
+
+.nueva-conversacion:hover {
+
+    background:
+        #1d5a40;
+
+}
+
+
+.nueva-conversacion span {
+
+    color:
+        #d7b95c;
+
+    font-size: 20px;
+
+    margin-right: 7px;
+
+}
+
+
+/* ==========================================
+   MENÚ
+========================================== */
+
+.titulo-menu {
+
+    font-size: 11px;
+
+    color:
+        #d7b95c;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    padding-left: 10px;
+
+}
+
+
+.opcion-menu {
+
+    width: 100%;
+
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    padding: 13px 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    text-align: left;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+}
+
+
+.opcion-menu:hover {
+
+    background:
+        #1d563d;
+
+}
+
+
+.opcion-menu span {
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================
+   INFORMACIÓN ALUMNO
+========================================== */
+
+.informacion-alumno {
+
+    margin-top: auto;
+
+    border-top:
+        1px solid rgba(255,255,255,0.15);
+
+    padding-top: 15px;
+
+    display: flex;
+
+    gap: 10px;
+
+    align-items: center;
+
+}
+
+
+.avatar-alumno {
+
+    width: 38px;
+
+    height: 38px;
+
+    background:
+        #c6a84b;
+
+    color:
+        #123d2b;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-weight: bold;
+
+}
+
+
+.informacion-alumno strong {
+
+    display: block;
+
+    font-size: 13px;
+
+}
+
+
+.informacion-alumno small {
+
+    display: block;
+
+    color:
+        #d4d4d4;
+
+    font-size: 10px;
+
+    max-width: 165px;
+
+}
+
+
+.cerrar-sesion {
+
+    margin-top: 12px;
+
+    text-align: center;
+
+    color:
+        #d7b95c;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+}
+
+
+/* ==========================================
+   CONTENIDO
+========================================== */
+
+.contenido {
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    background:
+        #f7f8f5;
+
+}
+
+
+/* ==========================================
+   CABECERA
+========================================== */
+
+.cabecera {
+
+    height: 76px;
+
+    background:
+        white;
+
+    border-bottom:
+        1px solid #dedfd9;
+
+    padding:
+        15px 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+
+.cabecera h1 {
+
+    margin: 0;
+
+    font-size: 20px;
+
+    color:
+        #123d2b;
+
+}
+
+
+.cabecera p {
+
+    margin:
+        4px 0 0;
+
+    font-size: 12px;
+
+    color:
+        #70756e;
+
+}
+
+
+.estado {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color:
+        #55705e;
+
+    font-size: 12px;
+
+}
+
+
+.estado span {
+
+    width: 8px;
+
+    height: 8px;
+
+    background:
+        #3a9b64;
+
+    border-radius: 50%;
+
+}
+
+
+/* ==========================================
+   CHAT
+========================================== */
+
+.chat {
+
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding:
+        35px 8%;
+
+}
+
+
+/* ==========================================
+   MENSAJES
+========================================== */
+
+.mensaje {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+
+    max-width: 850px;
+
+}
+
+
+.mensaje.usuario {
+
+    margin-left: auto;
+
+    justify-content: flex-end;
+
+}
+
+
+.avatar-bot {
+
+    width: 38px;
+
+    height: 38px;
+
+    flex-shrink: 0;
+
+    background:
+        #123d2b;
+
+    border:
+        2px solid #c6a84b;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.burbuja {
+
+    background:
+        white;
+
+    border:
+        1px solid #dedfd9;
+
+    padding:
+        15px 18px;
+
+    border-radius:
+        5px 17px 17px 17px;
+
+    line-height: 1.55;
+
+    font-size: 14px;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,0.04);
+
+}
+
+
+.usuario .burbuja {
+
+    background:
+        #123d2b;
+
+    color: white;
+
+    border-radius:
+        17px 5px 17px 17px;
+
+}
+
+
+.burbuja p {
+
+    margin:
+        8px 0;
+
+}
+
+
+/* ==========================================
+   TARJETAS DE TRÁMITES
+========================================== */
+
+.tarjetas-tramites {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 10px;
+
+    margin:
+        15px 0;
+
+}
+
+
+.tarjetas-tramites button {
+
+    background:
+        #f5f6f1;
+
+    border:
+        1px solid #d5c178;
+
+    color:
+        #123d2b;
+
+    border-radius: 12px;
+
+    padding: 14px 10px;
+
+    cursor: pointer;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 7px;
+
+    font-size: 12px;
+
+    transition:
+        0.2s;
+
+}
+
+
+.tarjetas-tramites button:hover {
+
+    background:
+        #fff9df;
+
+    transform:
+        translateY(-2px);
+
+}
+
+
+.tarjetas-tramites button:first-child {
+
+    font-size: 19px;
+
+}
+
+
+/* ==========================================
+   ZONA DE ESCRITURA
+========================================== */
+
+.zona-escritura {
+
+    padding:
+        15px 8% 18px;
+
+    background:
+        #f7f8f5;
+
+}
+
+
+.formulario-chat {
+
+    max-width:
+        850px;
+
+    margin:
+        auto;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    background:
+        white;
+
+    border:
+        1px solid #c9cbbf;
+
+    border-radius: 16px;
+
+    padding:
+        7px 8px 7px 17px;
+
+    box-shadow:
+        0 8px 25px rgba(18,61,43,0.08);
+
+}
+
+
+.formulario-chat:focus-within {
+
+    border-color:
+        #c6a84b;
+
+    box-shadow:
+        0 0 0 3px rgba(198,168,75,0.15);
+
+}
+
+
+.formulario-chat input {
+
+    flex: 1;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 14px;
+
+    color:
+        #30342f;
+
+}
+
+
+.formulario-chat button {
+
+    width: 42px;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        #c6a84b;
+
+    color:
+        #123d2b;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+}
+
+
+.formulario-chat button:hover {
+
+    background:
+        #d8bd62;
+
+}
+
+
+.aviso {
+
+    max-width:
+        850px;
+
+    margin:
+        8px auto 0;
+
+    text-align: center;
+
+    font-size: 10px;
+
+    color:
+        #777d75;
+
+}
+
+
+/* ==========================================
+   LOGIN / REGISTRO
+========================================== */
+
+.pagina-login {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0e3022,
+            #174a35,
+            #c6a84b
+        );
+
+}
+
+
+.tarjeta-registro {
+
+    width:
+        min(440px, 92%);
+
+    background:
+        white;
+
+    border-radius: 22px;
+
+    padding:
+        38px;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,0.25);
+
+    text-align: center;
+
+}
+
+
+.logo-grande {
+
+    width: 65px;
+
+    height: 65px;
+
+    margin:
+        0 auto 15px;
+
+    background:
+        #123d2b;
+
+    border:
+        3px solid #c6a84b;
+
+    border-radius: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 30px;
+
+}
+
+
+.tarjeta-registro h1 {
+
+    margin:
+        0;
+
+    color:
+        #123d2b;
+
+}
+
+
+.subtitulo-login {
+
+    color:
+        #777;
+
+    font-size: 13px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.tarjeta-registro form {
+
+    text-align: left;
+
+}
+
+
+.tarjeta-registro label {
+
+    display: block;
+
+    margin:
+        14px 0 6px;
+
+    color:
+        #284a39;
+
+    font-weight: 600;
+
+    font-size: 13px;
+
+}
+
+
+.tarjeta-registro input,
+
+.tarjeta-registro select {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border:
+        1px solid #d3d5cf;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    background:
+        white;
+
+}
+
+
+.tarjeta-registro input:focus,
+
+.tarjeta-registro select:focus {
+
+    border-color:
+        #c6a84b;
+
+}
+
+
+.boton-principal {
+
+    width: 100%;
+
+    margin-top: 22px;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background:
+        #123d2b;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+
+.boton-principal:hover {
+
+    background:
+        #1b5940;
+
+}
+
+
+.texto-enlace {
+
+    font-size: 13px;
+
+    color:
+        #777;
+
+    margin-top: 20px;
+
+}
+
+
+.texto-enlace a {
+
+    color:
+        #8d7427;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+}
+
+
+.mensaje-error {
+
+    background:
+        #fbe8e8;
+
+    color:
+        #9b3030;
+
+    border:
+        1px solid #e8bcbc;
+
+    padding: 10px;
+
+    border-radius: 9px;
+
+    font-size: 12px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 800px) {
+
+    .barra-lateral {
+
+        width: 220px;
+
+    }
+
+    .chat {
+
+        padding:
+            25px 4%;
+
+    }
+
+    .zona-escritura {
+
+        padding:
+            12px 4%;
+
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .barra-lateral {
+
+        display: none;
+
+    }
+
+
+    .tarjetas-tramites {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}

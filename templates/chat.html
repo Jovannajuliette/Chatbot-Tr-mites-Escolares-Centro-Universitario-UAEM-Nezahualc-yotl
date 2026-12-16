@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Asistente UAEM Nezahualcóyotl
+    </title>
+
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="aplicacion">
+
+
+    <!-- =================================
+         BARRA LATERAL
+    ================================== -->
+
+    <aside class="barra-lateral">
+
+
+        <div class="logo">
+
+            <div class="logo-icono">
+                🎓
+            </div>
+
+
+            <div class="logo-texto">
+
+                <strong>
+                    Asistente UAEM
+                </strong>
+
+                <span>
+                    Nezahualcóyotl
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="nueva-conversacion"
+            onclick="nuevaConversacion()">
+
+            <span>
+                +
+            </span>
+
+            Nueva conversación
+
+        </button>
+
+
+        <p class="titulo-menu">
+            TRÁMITES ESCOLARES
+        </p>
+
+
+        <button
+            class="opcion-menu"
+            onclick="enviarSugerencia('requisitos servicio social')">
+
+            🎓
+
+            <span>
+                Servicio Social
+            </span>
+
+        </button>
+
+
+        <button
+            class="opcion-menu"
+            onclick="enviarSugerencia('paquete 1 practicas profesionales')">
+
+            💼
+
+            <span>
+                Prácticas Profesionales
+            </span>
+
+        </button>
+
+
+        <button
+            class="opcion-menu"
+            onclick="enviarSugerencia('modalidades titulacion')">
+
+            📜
+
+            <span>
+                Titulación
+            </span>
+
+        </button>
+
+
+        <div class="informacion-alumno">
+
+            <div class="avatar-alumno">
+
+                {{ nombre[0]|upper }}
+
+            </div>
+
+
+            <div>
+
+                <strong>
+                    {{ nombre }}
+                </strong>
+
+                <small>
+                    {{ carrera }}
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <a
+            href="{{ url_for('logout') }}"
+            class="cerrar-sesion">
+
+            Cerrar sesión
+
+        </a>
+
+
+    </aside>
+
+
+
+    <!-- =================================
+         CONTENIDO PRINCIPAL
+    ================================== -->
+
+    <main class="contenido">
+
+
+        <header class="cabecera">
+
+
+            <div>
+
+                <h1>
+                    Asistente Virtual
+                </h1>
+
+                <p>
+                    Centro Universitario UAEM Nezahualcóyotl
+                </p>
+
+            </div>
+
+
+            <div class="estado">
+
+                <span></span>
+
+                En línea
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =================================
+             CHAT
+        ================================== -->
+
+        <section
+            class="chat"
+            id="chatbox">
+
+
+            <div class="mensaje bot">
+
+
+                <div class="avatar-bot">
+                    🤖
+                </div>
+
+
+                <div class="burbuja">
+
+                    <strong>
+                        Hola, {{ nombre }} 👋
+                    </strong>
+
+
+                    <p>
+
+                        Soy el Asistente Virtual del
+                        Centro Universitario UAEM
+                        Nezahualcóyotl.
+
+                    </p>
+
+
+                    <p>
+
+                        Puedo orientarte sobre:
+
+                    </p>
+
+
+                    <div class="tarjetas-tramites">
+
+
+                        <button onclick="enviarSugerencia('requisitos servicio social')">
+
+                            🎓
+                            <span>
+                                Servicio Social
+                            </span>
+
+                        </button>
+
+
+                        <button onclick="enviarSugerencia('paquete 1 practicas profesionales')">
+
+                            💼
+                            <span>
+                                Prácticas Profesionales
+                            </span>
+
+                        </button>
+
+
+                        <button onclick="enviarSugerencia('modalidades titulacion')">
+
+                            📜
+                            <span>
+                                Titulación
+                            </span>
+
+                        </button>
+
+
+                    </div>
+
+
+                    <p>
+
+                        ¿En qué trámite necesitas orientación?
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================
+             ENTRADA
+        ================================== -->
+
+        <div class="zona-escritura">
+
+
+            <form
+                id="formChat"
+                class="formulario-chat">
+
+
+                <input
+                    type="text"
+                    id="mensaje"
+                    placeholder="Escribe tu pregunta..."
+                    autocomplete="off">
+
+
+                <button
+                    type="submit"
+                    id="btnEnviar">
+
+                    ➤
+
+                </button>
+
+
+            </form>
+
+
+            <p class="aviso">
+
+                La información es de orientación general.
+                Verifica los requisitos vigentes con el área correspondiente.
+
+            </p>
+
+
+        </div>
+
+
+    </main>
+
+
+</div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+</body>
+
+</html>

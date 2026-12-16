@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Iniciar sesión | UAEM</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body class="pagina-login">
+
+
+<div class="tarjeta-registro">
+
+
+    <div class="logo-grande">
+        🎓
+    </div>
+
+
+    <h1>
+        Asistente Virtual
+    </h1>
+
+
+    <p class="subtitulo-login">
+
+        Centro Universitario UAEM Nezahualcóyotl
+
+    </p>
+
+
+    {% if error %}
+
+        <div class="mensaje-error">
+            {{ error }}
+        </div>
+
+    {% endif %}
+
+
+    <form method="POST">
+
+
+        <label>
+            Matrícula
+        </label>
+
+        <input
+            type="text"
+            name="matricula"
+            placeholder="Ingresa tu matrícula"
+            required>
+
+
+        <label>
+            Contraseña
+        </label>
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Ingresa tu contraseña"
+            required>
+
+
+        <button
+            type="submit"
+            class="boton-principal">
+
+            Iniciar sesión
+
+        </button>
+
+
+    </form>
+
+
+    <p class="texto-enlace">
+
+        ¿No tienes una cuenta?
+
+        <a href="{{ url_for('registro') }}">
+            Crear cuenta
+        </a>
+
+    </p>
+
+
+</div>
+
+
+</body>
+
+</html>
