@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Registro | Asistente UAEM</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body class="pagina-login">
+
+
+<div class="tarjeta-registro">
+
+
+    <div class="logo-grande">
+        🎓
+    </div>
+
+
+    <h1>
+        Crear cuenta
+    </h1>
+
+
+    <p class="subtitulo-login">
+
+        Asistente Virtual UAEM Nezahualcóyotl
+
+    </p>
+
+
+    {% if error %}
+
+        <div class="mensaje-error">
+            {{ error }}
+        </div>
+
+    {% endif %}
+
+
+    <form method="POST">
+
+
+        <label>
+            Nombre completo
+        </label>
+
+        <input
+            type="text"
+            name="nombre"
+            placeholder="Escribe tu nombre completo"
+            required>
+
+
+        <label>
+            Matrícula
+        </label>
+
+        <input
+            type="text"
+            name="matricula"
+            placeholder="Ejemplo: 2023001234"
+            required>
+
+
+        <label>
+            Carrera
+        </label>
+
+        <select name="carrera" required>
+
+            <option value="">
+                Selecciona tu carrera
+            </option>
+
+            <option value="Licenciatura en Comercio Internacional">
+                Licenciatura en Comercio Internacional
+            </option>
+
+            <option value="Licenciatura en Seguridad Ciudadana">
+                Licenciatura en Seguridad Ciudadana
+            </option>
+
+            <option value="Licenciatura en Educación para la Salud">
+                Licenciatura en Educación para la Salud
+            </option>
+
+            <option value="Ingeniería en Sistemas Inteligentes">
+                Ingeniería en Sistemas Inteligentes
+            </option>
+
+            <option value="Ingeniería en Transporte">
+                Ingeniería en Transporte
+            </option>
+
+        </select>
+
+
+        <label>
+            Contraseña
+        </label>
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Crea una contraseña"
+            required>
+
+
+        <button
+            type="submit"
+            class="boton-principal">
+
+            Crear cuenta
+
+        </button>
+
+
+    </form>
+
+
+    <p class="texto-enlace">
+
+        ¿Ya tienes una cuenta?
+
+        <a href="{{ url_for('login') }}">
+            Iniciar sesión
+        </a>
+
+    </p>
+
+
+</div>
+
+
+</body>
+
+</html>
